@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tıkla-Zıpla</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="top">
+        <div class="brand">
+          <div class="title">Tıkla‑Zıpla</div>
+          <div class="hint">Tıkla / Dokun / Boşluk: Zıpla (Çift Zıplama) • R: Yeniden Başlat</div>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="label">Skor</div>
+            <div id="score" class="value">0</div>
+          </div>
+          <div class="stat">
+            <div class="label">Rekor</div>
+            <div id="best" class="value">0</div>
+          </div>
+        </div>
+      </header>
+
+      <section class="game">
+        <canvas id="c" width="960" height="480" aria-label="Oyun alanı"></canvas>
+        <div id="overlay" class="overlay" role="status" aria-live="polite">
+          <div class="card">
+            <div id="overlayTitle" class="overlayTitle">Başlamak için tıkla</div>
+            <div id="overlayText" class="overlayText">
+              Engellerin üzerinden zıpla. Ne kadar yaşarsan o kadar skor.
+            </div>
+            <div class="overlayButtons">
+              <button id="btnStart" class="btn primary" type="button">Başlat</button>
+              <button id="btnHow" class="btn" type="button">Nasıl oynanır</button>
+            </div>
+            <div id="how" class="how hidden">
+              <ul>
+                <li>Tıkla / dokun / <b>Boşluk</b>: zıpla</li>
+                <li><b>R</b>: yeniden başlat</li>
+                <li>Telefon: ekrana dokun</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="bottom">
+        <span>İpucu: Zıplamayı engelin dibinde değil, biraz önce yap.</span>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
